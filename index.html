@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VINALEX HOTEL | Experience Comfort</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">
+        VINALEX
+        <span>HOTEL & RESORT</span>
+    </div>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#hotel">HOTEL</a>
+        <a href="#rooms">ROOMS</a>
+        <a href="#amenities">AMENITIES</a>
+        <a href="#gallery">GALLERY</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+
+    <div class="search">
+        <input type="text" id="searchInput" placeholder="Search hotel...">
+        <button onclick="searchWebsite()">SEARCH</button>
+    </div>
+</header>
+
+<!-- FIRST -->
+<div class="hero" id="home">
+    <div>
+        <h1>VINALEX HOTEL</h1>
+        <p>EXPERIENCE COMFORT. EXPERIENCE ELEGANCE.</p>
+        <a href="#about">DISCOVER MORE</a>
+    </div>
+</div>
+
+<!-- ABOUT US -->
+<section class="about-us" id="about">
+
+    <div class="section-title">
+        <h2>ABOUT US</h2>
+        <p>Get to know the people behind VINALEX HOTEL.</p>
+    </div>
+
+    <div class="about-intro">
+        <h3>MEET OUR TEAM</h3>
+        <p>
+            We are the people behind VINALEX HOTEL.
+            Our team is dedicated to creating a welcoming
+            experience through teamwork, creativity, and
+            commitment to quality hospitality.
+        </p>
+    </div>
+
+    <div class="team-container">
+
+        <div class="team-card">
+            <img src="member2.jpg" alt="John Vincent" width="400" height="300">
+            <h3>JOHN VINCENT PADUGA</h3>
+            <span>PROJECT LEADER</span>
+            <p>
+                Responsible for planning and organizing the
+                VINALEX HOTEL website project. Helped coordinate
+                the team's tasks and ensure that the project
+                followed its objectives.
+            </p>
+        </div>
+
+        <div class="team-card">
+            <img src="member3.jpg" alt="Lex Moises" width="400" height="300">
+            <h3>LEX MOISES ARCHE</h3>
+            <span>WEB DESIGNER</span>
+            <p>
+                Responsible for designing the website's overall
+                appearance and layout. Helped choose the colors,
+                typography, images, and visual elements.
+            </p>
+        </div>
+
+        <div class="team-card">
+            <img src="member1.jpg" alt="Nash Malinao" width="400" height="300">
+            <h3>NASH MALINAO</h3>
+            <span>WEB DEVELOPER</span>
+            <p>
+                Responsible for developing the website using
+                HTML, CSS, and JavaScript. Worked on the
+                navigation bar, image slider, and interactive features.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- HOTEL -->
+<section id="hotel">
+    <div class="hotel">
+        <div class="slider" id="aboutSlider">
+            <div class="slides">
+                <img src="front.png" alt="Hotel front">
+                <img src="pool.png" alt="pool">
+                <img src="frontoffice.avif" alt="front office">
+                <img src="resturant.avif" alt="resturant">
+                <img src="topview.png" alt="top view">
+                <img src="inside.png" alt="inside">
+            </div>
+            <button class="slider-btn prev" aria-label="Previous">&#10094;</button>
+            <button class="slider-btn next" aria-label="Next">&#10095;</button>
+            <div class="dots"></div>
+        </div>
+
+        <div class="about-text">
+            <h2>WELCOME TO VINALEX</h2>
+            <p>
+                Welcome to VINALEX HOTEL, where comfort meets elegance.
+                Discover a relaxing atmosphere, beautiful surroundings,
+                and memorable hospitality.
+            </p>
+            <p>
+                Whether you are looking for relaxation or a memorable
+                getaway, VINALEX is a place where comfort and style come together.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ROOMS -->
+<section class="rooms" id="rooms">
+    <div class="section-title">
+        <h2>OUR ROOMS</h2>
+        <p>Discover spaces designed for comfort and relaxation.</p>
+    </div>
+
+    <div class="room-container">
+
+        <a href="room-details.html?room=standard" class="room-card">
+            <img src="standard.avif" alt="Standard room">
+            <h3>STANDARD ROOM</h3>
+            <p>A cozy and comfortable space for a relaxing stay.</p>
+        </a>
+
+        <a href="room-details.html?room=deluxe" class="room-card">
+            <img src="deluxe.avif" alt="Deluxe room">
+            <h3>DELUXE ROOM</h3>
+            <p>Enjoy modern interiors and an elegant atmosphere.</p>
+        </a>
+
+        <a href="room-details.html?room=executive" class="room-card">
+            <img src="executive.avif" alt="Executive room">
+            <h3>EXECUTIVE ROOM</h3>
+            <p>Experience spacious and sophisticated accommodation.</p>
+        </a>
+
+        <a href="room-details.html?room=junior" class="room-card">
+            <img src="junior.avif" alt="Junior suite">
+            <h3>JUNIOR SUITE</h3>
+            <p>A stylish room with a separate sitting area.</p>
+        </a>
+
+        <a href="room-details.html?room=suite" class="room-card">
+            <img src="suite.avif" alt="Suite room">
+            <h3>SUITE ROOM</h3>
+            <p>A spacious suite with a separate living area and bedroom.</p>
+        </a>
+
+        <a href="room-details.html?room=presidential" class="room-card">
+            <img src="present.avif" alt="Presidential suite">
+            <h3>PRESIDENTIAL SUITE</h3>
+            <p>Our most luxurious accommodation.</p>
+        </a>
+
+        <a href="room-details.html?room=single" class="room-card">
+            <img src="single.avif" alt="Single room">
+            <h3>SINGLE ROOM</h3>
+            <p>A comfortable room ideal for solo travelers.</p>
+        </a>
+
+        <a href="room-details.html?room=double" class="room-card">
+            <img src="dobol.avif" alt="Double room">
+            <h3>DOUBLE ROOM</h3>
+            <p>A room with one double bed.</p>
+        </a>
+
+        <a href="room-details.html?room=twin" class="room-card">
+            <img src="twin1.avif" alt="Twin room">
+            <h3>TWIN ROOM</h3>
+            <p>A room with two separate beds.</p>
+        </a>
+
+        <a href="room-details.html?room=family" class="room-card">
+            <img src="family.avif" alt="Family room">
+            <h3>FAMILY ROOM</h3>
+            <p>A spacious room designed for families.</p>
+        </a>
+
+        <a href="room-details.html?room=connecting" class="room-card">
+            <img src="connect.avif" alt="Connecting room">
+            <h3>CONNECTING ROOM</h3>
+            <p>Two rooms joined by an interior door.</p>
+        </a>
+
+        <a href="room-details.html?room=accessible" class="room-card">
+            <img src="acces.avif" alt="Accessible room">
+            <h3>ACCESSIBLE ROOM</h3>
+            <p>A room designed for easy and comfortable access.</p>
+        </a>
+
+    </div>
+</section>
+
+<!-- AMENITIES -->
+<section id="amenities">
+    <div class="section-title">
+        <h2>OUR AMENITIES</h2>
+        <p>Discover the features and facilities of VINALEX.</p>
+    </div>
+
+    <div class="amenities-container">
+        <div class="amenity">
+            <h3>FREE WIFI</h3>
+            <p>Stay connected.</p>
+        </div>
+
+        <div class="amenity">
+            <h3>SWIMMING POOL</h3>
+            <p>Relax and refresh.</p>
+        </div>
+
+        <div class="amenity">
+            <h3>RESTAURANT</h3>
+            <p>Enjoy delicious meals.</p>
+        </div>
+
+        <div class="amenity">
+            <h3>ROOM SERVICE</h3>
+            <p>Enjoy added convenience.</p>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+    <div class="section-title">
+        <h2>HOTEL GALLERY</h2>
+        <p>A glimpse of the VINALEX experience. Click a photo to view it.</p>
+    </div>
+
+    <div class="gallery-box">
+
+        <input type="radio" name="gal" id="g0" checked>
+        <input type="radio" name="gal" id="g1">
+        <input type="radio" name="gal" id="g2">
+        <input type="radio" name="gal" id="g3">
+        <input type="radio" name="gal" id="g4">
+        <input type="radio" name="gal" id="g5">
+        <input type="radio" name="gal" id="g6">
+
+        <!-- CAROUSEL -->
+        <div class="gal-track">
+            <label for="g1"><img src="view.avif" alt="Hotel exterior"></label>
+            <label for="g2"><img src="gal2.avif" alt="Resort pool"></label>
+            <label for="g3"><img src="gal3.avif" alt="Hotel resort"></label>
+            <label for="g4"><img src="front.png" alt="Hotel front"></label>
+            <label for="g5"><img src="pool.png" alt="Pool"></label>
+            <label for="g6"><img src="gal4.avif" alt="Inside"></label>
+        </div>
+
+        <!-- EXPANDED VIEW -->
+        <div class="gal-lightbox lb-1">
+            <label for="g0" class="lb-bg"></label>
+            <img src="view.avif" alt="Hotel exterior">
+            <label for="g0" class="lb-close">&times;</label>
+            <label for="g6" class="lb-arrow lb-prev">&#10094;</label>
+            <label for="g2" class="lb-arrow lb-next">&#10095;</label>
+        </div>
+
+        <div class="gal-lightbox lb-2">
+            <label for="g0" class="lb-bg"></label>
+            <img src="gal2.avif" alt="Resort pool">
+            <label for="g0" class="lb-close">&times;</label>
+            <label for="g1" class="lb-arrow lb-prev">&#10094;</label>
+            <label for="g3" class="lb-arrow lb-next">&#10095;</label>
+        </div>
+
+        <div class="gal-lightbox lb-3">
+            <label for="g0" class="lb-bg"></label>
+            <img src="gal3.avif" alt="Hotel resort">
+            <label for="g0" class="lb-close">&times;</label>
+            <label for="g2" class="lb-arrow lb-prev">&#10094;</label>
+            <label for="g4" class="lb-arrow lb-next">&#10095;</label>
+        </div>
+
+        <div class="gal-lightbox lb-4">
+            <label for="g0" class="lb-bg"></label>
+            <img src="front.png" alt="Hotel front">
+            <label for="g0" class="lb-close">&times;</label>
+            <label for="g3" class="lb-arrow lb-prev">&#10094;</label>
+            <label for="g5" class="lb-arrow lb-next">&#10095;</label>
+        </div>
+
+        <div class="gal-lightbox lb-5">
+            <label for="g0" class="lb-bg"></label>
+            <img src="pool.png" alt="Pool">
+            <label for="g0" class="lb-close">&times;</label>
+            <label for="g4" class="lb-arrow lb-prev">&#10094;</label>
+            <label for="g6" class="lb-arrow lb-next">&#10095;</label>
+        </div>
+
+        <div class="gal-lightbox lb-6">
+            <label for="g0" class="lb-bg"></label>
+            <img src="gal4.avif" alt="Inside">
+            <label for="g0" class="lb-close">&times;</label>
+            <label for="g5" class="lb-arrow lb-prev">&#10094;</label>
+            <label for="g1" class="lb-arrow lb-next">&#10095;</label>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROMOTION -->
+<section class="promo">
+    <h2>DISCOVER VINALEX</h2>
+    <p>Where every moment becomes a memorable experience.</p>
+    <a href="#contact">GET IN TOUCH</a>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+    <h2>VINALEX</h2>
+    <p>HOTEL & RESORT</p>
+    <p>Experience Comfort. Experience Elegance.</p>
+    <p>Email: VINALEXHOTEL@gmail.com</p>
+    <p>Phone: 09921574867</p>
+    <p>© 2026 VINALEX HOTEL. All Rights Reserved.</p>
+</footer>
+
+<footer id="footer-logo">
+    <img src="logo.png" alt="Vinalex Logo" class="footer-logo">
+    <p>© 2026 VINALEX HOTEL. All Rights Reserved.</p>
+</footer>
+
+<!-- HOTEL SLIDER SCRIPT -->
+<script>
+(function () {
+    const slider = document.getElementById("aboutSlider");
+    const slides = [...slider.querySelectorAll(".slides img")];
+    const dots = slider.querySelector(".dots");
+    const n = slides.length;
+    let i = 0, timer;
+
+    slides.forEach((_, k) => {
+        const d = document.createElement("button");
+        d.setAttribute("aria-label", "Go to image " + (k + 1));
+        d.onclick = () => { go(k); restart(); };
+        dots.appendChild(d);
+    });
+
+    function go(k) {
+        i = (k + n) % n;
+        slides.forEach((s, idx) => {
+            s.className = "";
+            if (idx === i) s.className = "active";
+            else if (idx === (i + 1) % n) s.className = "next";
+            else if (idx === (i - 1 + n) % n) s.className = "prev";
+        });
+        [...dots.children].forEach((d, idx) => d.classList.toggle("on", idx === i));
+    }
+
+    function restart() { clearInterval(timer); timer = setInterval(() => go(i + 1), 5000); }
+
+    slider.querySelector(".next").onclick = () => { go(i + 1); restart(); };
+    slider.querySelector(".prev").onclick = () => { go(i - 1); restart(); };
+
+    slides.forEach((s) => s.addEventListener("click", () => {
+        if (s.classList.contains("next")) go(i + 1);
+        if (s.classList.contains("prev")) go(i - 1);
+        restart();
+    }));
+
+    let x0 = null;
+    slider.addEventListener("touchstart", e => x0 = e.touches[0].clientX, { passive: true });
+    slider.addEventListener("touchend", e => {
+        if (x0 === null) return;
+        const dx = e.changedTouches[0].clientX - x0;
+        if (Math.abs(dx) > 40) { go(i + (dx < 0 ? 1 : -1)); restart(); }
+        x0 = null;
+    });
+
+    go(0); restart();
+})();
+</script>
+
+<!-- SEARCH SCRIPT -->
+<script>
+function searchWebsite() {
+    const query = document.getElementById("searchInput")
+        .value.toLowerCase().trim();
+
+    if (!query) {
+        alert("Please enter something to search.");
+        return;
+    }
+
+    const sections = document.querySelectorAll("section, .hero");
+    let found = false;
+
+    sections.forEach(section => {
+        if (section.innerText.toLowerCase().includes(query)) {
+            section.scrollIntoView({ behavior: "smooth" });
+            found = true;
+        }
+    });
+
+    if (!found) {
+        alert("No matching information found. Please try another keyword.");
+    }
+}
+
+document.getElementById("searchInput")
+.addEventListener("keydown", function(event) {
+    if (event.key === "Enter") {
+        searchWebsite();
+    }
+});
+</script>
+
+<!-- SMOOTH SCROLL SCRIPT -->
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', e => {
+        const target = document.querySelector(link.getAttribute('href'));
+        if (!target) return;
+        e.preventDefault();
+
+        const start = window.scrollY;
+        const end = Math.max(0, target.getBoundingClientRect().top + start - 100);
+        const distance = end - start;
+        const duration = 1000;
+        let startTime = null;
+
+        function ease(t) {
+            return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+        }
+
+        function step(now) {
+            if (!startTime) startTime = now;
+            const p = Math.min((now - startTime) / duration, 1);
+            window.scrollTo({ top: start + distance * ease(p), behavior: 'instant' });
+            if (p < 1) requestAnimationFrame(step);
+        }
+
+        requestAnimationFrame(step);
+    });
+});
+</script>
+
+</body>
+</html>
